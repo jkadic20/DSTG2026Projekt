@@ -1,0 +1,11 @@
+# Lokalne postavke i privremene datoteke
+.DS_Store
+.vscode/
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+Rplots.pdf
+
+# Arhive projekta
+/DSTG_*.zip
